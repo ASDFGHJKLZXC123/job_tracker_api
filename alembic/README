@@ -1,0 +1,7 @@
+Generic single-database configuration.
+
+Run migrations:
+    alembic upgrade head
+
+Generate a new migration (review before committing):
+    alembic revision --autogenerate -m "describe change"
